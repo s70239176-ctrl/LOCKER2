@@ -1,0 +1,14 @@
+# nixpacks.toml — Nixpacks config for Railway
+# package.json is at the repo root — no cd needed anywhere.
+
+[phases.setup]
+nixPkgs = ["nodejs_20"]
+
+[phases.install]
+cmds = ["npm install"]
+
+[phases.build]
+cmds = ["npm run build"]
+
+[start]
+cmd = "npm run preview"
